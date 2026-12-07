@@ -27,7 +27,7 @@ I build resilient backend systems, AI integrations, and high-performance tooling
 
 ### Featured Engineering
 
-I've published over **130+ open-source projects**.
+I've published over **120+ open-source projects**.
 
 - **[zero-downtime-db-migrations](https://github.com/ranajahanzaib/zero-downtime-db-migrations):** Production-grade zero-downtime PostgreSQL schema migrations in Go, with phased rollouts, backfills, and automated verification.
 - **[background-job-recovery](https://github.com/ranajahanzaib/background-job-recovery):** Go reference architecture for crash-safe background job recovery using PostgreSQL fencing tokens, a transactional outbox, and NATS JetStream.
@@ -57,11 +57,11 @@ I've published over **130+ open-source projects**.
 ### Full Project Index
 
 <details>
-<summary><b>130+ Systems, Backend, & AI Projects (Open Source)</b></summary>
+<summary><b>120+ Systems, Backend, & AI Projects (Open Source)</b></summary>
 <br>
 
 <details>
-<summary><b>AI Agents & Business Automation</b> · 7</summary>
+<summary><b>AI Agents & Business Automation</b> · 8</summary>
 <br>
 
 - **[business-operations-agent](https://github.com/ranajahanzaib/business-operations-agent):** Python, local-first AI business operations reference system with LangGraph, human approvals, and SQLite verification.
@@ -71,6 +71,7 @@ I've published over **130+ open-source projects**.
 - **[ai-workflow-cost-analyzer](https://github.com/ranajahanzaib/ai-workflow-cost-analyzer):** Python, local economics engine to measure the true cost of verified AI workflow outcomes, retries, and human labor.
 - **[multi-tenant-rag](https://github.com/ranajahanzaib/multi-tenant-rag):** Python, production reference for multi-tenant, permission-aware RAG using PostgreSQL row-level security, FastAPI, and React.
 - **[workers-aide](https://github.com/ranajahanzaib/workers-aide):** Open-source business AI agents powered by Cloudflare. Deploy to your own free Cloudflare account, configure your business, and automate customer interactions.
+- **[WaiChat](https://github.com/ranajahanzaib/waichat):** Fully open-source AI chat platform running entirely on the edge using Cloudflare Workers, D1, and Workers AI.
 
 </details>
 
@@ -157,7 +158,7 @@ I've published over **130+ open-source projects**.
 </details>
 
 <details>
-<summary><b>Cloudflare & Backend Reliability Tooling</b> · 5</summary>
+<summary><b>Cloudflare & Backend Reliability Tooling</b> · 6</summary>
 <br>
 
 - **[d1-preflight](https://github.com/ranajahanzaib/d1-preflight):** Offline Rust CLI that analyzes Cloudflare D1 migrations against disposable SQLite snapshots. Detects schema risks, data loss, integrity failures, and query plan regressions.
@@ -165,6 +166,7 @@ I've published over **130+ open-source projects**.
 - **[tenant-fence](https://github.com/ranajahanzaib/tenant-fence):** Tests tenant isolation in multi-tenant APIs using verified fixtures, safe mutation checks, and reproducible reports.
 - **[api-backward-compatibility-tester](https://github.com/ranajahanzaib/api-backward-compatibility-tester):** Rust, catches breaking API changes before production with OpenAPI contract diffing and scenario replay.
 - **[firestore-listener-ledger](https://github.com/ranajahanzaib/firestore-listener-ledger):** Local-first Firestore listener profiler. Analyzes subscription behavior and estimates read usage with explicit assumptions.
+- **[rico](https://github.com/ranajahanzaib/rico):** High-performance Rust CLI for bulk image conversion and background removal. Runs in CI, processing thousands of assets for production environments.
 
 </details>
 
